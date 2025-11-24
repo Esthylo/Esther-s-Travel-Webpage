@@ -9,7 +9,7 @@
   <body>
     <!-- Navigation -->
     <nav>
-      <div class="logo">✈️ Wanderlust</div>
+      <div class="logo">✈️ DREAMLAND</div>
       <ul class="nav-links">
         <li><a href="#destinations">Destinations</a></li>
         <li><a href="#deals">Deals</a></li>
@@ -21,7 +21,7 @@
     <!-- Hero Section -->
     <section class="hero">
       <div class="hero-content">
-        <h1>Discover Your Next Adventure</h1>
+        <h1>Let's Plan your Trip on Your Next Adventure</h1>
         <p>
           Explore breathtaking destinations around the world with curated travel
           experiences and exclusive deals.
@@ -40,11 +40,7 @@
       <div class="destinations-grid">
         <!-- Destination Card 1 -->
         <div class="destination-card">
-          <img
-            src="/placeholder.svg?height=280&width=400"
-            alt="Bali Beach"
-            class="card-image"
-          />
+          <img src="indonesia.jpg" alt="Bali Beach" class="card-image" />
           <div class="card-content">
             <h3 class="card-title">Bali, Indonesia</h3>
             <p class="card-description">
@@ -71,11 +67,7 @@
 
         <!-- Destination Card 2 -->
         <div class="destination-card">
-          <img
-            src="/placeholder.svg?height=280&width=400"
-            alt="Paris"
-            class="card-image"
-          />
+          <img src="Paris.webp" alt="Paris" class="card-image" />
           <div class="card-content">
             <h3 class="card-title">Paris, France</h3>
             <p class="card-description">
@@ -102,11 +94,7 @@
 
         <!-- Destination Card 3 -->
         <div class="destination-card">
-          <img
-            src="/placeholder.svg?height=280&width=400"
-            alt="New York"
-            class="card-image"
-          />
+          <img src="new york.webp" alt="New York" class="card-image" />
           <div class="card-content">
             <h3 class="card-title">New York, USA</h3>
             <p class="card-description">
@@ -133,11 +121,7 @@
 
         <!-- Destination Card 4 -->
         <div class="destination-card">
-          <img
-            src="/placeholder.svg?height=280&width=400"
-            alt="Tokyo"
-            class="card-image"
-          />
+          <img src="Tokyo.jpeg" alt="Tokyo" class="card-image" />
           <div class="card-content">
             <h3 class="card-title">Tokyo, Japan</h3>
             <p class="card-description">
@@ -164,11 +148,7 @@
 
         <!-- Destination Card 5 -->
         <div class="destination-card">
-          <img
-            src="/placeholder.svg?height=280&width=400"
-            alt="Dubai"
-            class="card-image"
-          />
+          <img src="Dubia.webp" alt="Dubai" class="card-image" />
           <div class="card-content">
             <h3 class="card-title">Dubai, UAE</h3>
             <p class="card-description">
@@ -195,11 +175,7 @@
 
         <!-- Destination Card 6 -->
         <div class="destination-card">
-          <img
-            src="/placeholder.svg?height=280&width=400"
-            alt="Switzerland"
-            class="card-image"
-          />
+          <img src="Swizerland.jpeg" alt="Switzerland" class="card-image" />
           <div class="card-content">
             <h3 class="card-title">Swiss Alps</h3>
             <p class="card-description">
@@ -262,55 +238,11 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+    <div class="last-section">
       <p>
         &copy; 2025 Wanderlust Travels. Explore the world with confidence. All
         rights reserved.
       </p>
-    </footer>
-
-    <script>
-      // Smooth scroll for buttons
-      document.querySelectorAll('a[href^="#"], button').forEach((button) => {
-        button.addEventListener("click", function (e) {
-          const href = this.getAttribute("href");
-          if (href && href.startsWith("#")) {
-            e.preventDefault();
-            const target = document.querySelector(href);
-            if (target) {
-              target.scrollIntoView({ behavior: "smooth" });
-            }
-          }
-        });
-      });
-
-      // Card animation on scroll
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.style.opacity = "1";
-            entry.target.style.transform = "translateY(0)";
-          }
-        });
-      });
-
-      document.querySelectorAll(".destination-card").forEach((card) => {
-        card.style.opacity = "0";
-        card.style.transform = "translateY(20px)";
-        card.style.transition = "opacity 0.5s ease, transform 0.5s ease";
-        observer.observe(card);
-      });
-
-      // Form submission
-      document
-        .querySelector(".newsletter-form")
-        .addEventListener("submit", (e) => {
-          e.preventDefault();
-          alert(
-            "Thanks for subscribing! Check your email for exclusive offers."
-          );
-          e.target.reset();
-        });
-    </script>
+    </div>
   </body>
 </html>
